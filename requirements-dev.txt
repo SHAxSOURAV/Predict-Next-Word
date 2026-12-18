@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Training, corpus download, notebooks & testing
+nltk>=3.8.0,<4.0.0
+scikit-learn>=1.3.0,<1.8.0
+pytest>=8.0.0
+jupyter>=1.0.0
